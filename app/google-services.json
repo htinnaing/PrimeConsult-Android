@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "287194395347",
+    "project_id": "primeconsult-a9a1d",
+    "storage_bucket": "primeconsult-a9a1d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:287194395347:android:4c3626d3ef9170735bda26",
+        "android_client_info": {
+          "package_name": "com.example.primeconsultapplication"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDiAF9_HNgk7r9JxL86Tal7qxwrH7H2yFM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
