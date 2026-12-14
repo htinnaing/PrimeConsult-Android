@@ -1,24 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
-<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    android:layout_width="match_parent"
-    android:layout_height="match_parent"
-    android:orientation="vertical"
-    android:gravity="center"
-    android:padding="24dp">
-
-    <TextView
-        android:id="@+id/txtWelcome"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:textSize="24sp"
-        android:textStyle="bold"
-        android:gravity="center"/>
-
-    <Button
-        android:id="@+id/btnLogout"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:text="Logout"
-        android:layout_marginTop="30dp"/>
-
-</LinearLayout>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+ <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:gravity="center_vertical" android:padding="24dp">
+  <TextView android:id="@+id/txtWelcome" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Welcome" android:textSize="28sp" android:textStyle="bold"/>
+  <TextView android:id="@+id/txtRole" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Workspace" android:textSize="16sp" android:layout_marginTop="6dp" android:layout_marginBottom="28dp"/>
+  <Button android:id="@+id/btnBook" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Book a consultation"/>
+  <Button android:id="@+id/btnAppointments" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="My appointments" android:layout_marginTop="10dp"/>
+  <Button android:id="@+id/btnRequests" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Consultation requests" android:layout_marginTop="10dp"/>
+  <Button android:id="@+id/btnLogout" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Logout" android:layout_marginTop="30dp"/>
+ </LinearLayout>
+</ScrollView>

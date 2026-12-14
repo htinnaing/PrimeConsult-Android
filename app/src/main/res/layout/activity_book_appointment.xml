@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+ <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="22dp">
+  <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Book a consultation" android:textSize="26sp" android:textStyle="bold" android:layout_marginBottom="20dp"/>
+  <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Select lecturer" android:textStyle="bold"/>
+  <Spinner android:id="@+id/spLecturer" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+  <EditText android:id="@+id/etTopic" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Consultation topic" android:inputType="textCapSentences" android:layout_marginTop="14dp"/>
+  <EditText android:id="@+id/etDetails" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Explain what you need help with (optional)" android:inputType="textCapSentences|textMultiLine" android:minLines="3" android:gravity="top"/>
+  <Button android:id="@+id/btnChooseDate" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Choose date" android:layout_marginTop="16dp"/>
+  <TextView android:id="@+id/tvDate" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="No date selected" android:padding="8dp"/>
+  <Button android:id="@+id/btnChooseTime" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Choose time"/>
+  <TextView android:id="@+id/tvTime" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="No time selected" android:padding="8dp"/>
+  <CheckBox android:id="@+id/cbConfirm" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="I confirm that the selected date and time are suitable." android:layout_marginTop="12dp"/>
+  <Button android:id="@+id/btnSubmit" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Submit request" android:layout_marginTop="18dp"/>
+ </LinearLayout>
+</ScrollView>

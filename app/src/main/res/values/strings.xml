@@ -1,8 +1,4 @@
 <resources>
-    <string name="app_name">PrimeConsultApplication</string>
-    <string name="welcome_message">Welcome to PrimeConsult\n\nLogged in as: %s</string>
-    <string-array name="user_roles">
-        <item>Student</item>
-        <item>Lecturer</item>
-    </string-array>
+ <string name="app_name">PrimeConsult</string>
+ <string-array name="user_roles"><item>Student</item><item>Lecturer</item></string-array>
 </resources>
